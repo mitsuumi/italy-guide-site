@@ -1,0 +1,1 @@
+import{n as e}from"./index-VXQWzIqg.js";function t(t,n,r){for(let i of r){let r=i.points[0],a=i.points[i.points.length-1];if(r&&a){if(e(r,t)&&e(a,n))return i.points;if(e(r,n)&&e(a,t))return[...i.points].reverse()}}}function n(n,r){let i=[];for(let a=1;a<n.length;a++){let o=n[a-1].latLng,s=n[a].latLng;e(o,s)||i.push(t(o,s,r)??[o,s])}return i}export{n as t};
